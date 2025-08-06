@@ -1,0 +1,14 @@
+components:
+  frontend-proxy:
+    ingress:
+      enabled: true
+      annotations: {}
+      annotations:
+        kubernetes.io/ingress.class: alb
+        kubernetes.io/role/elb: 1
+      ingressClassName: alb
+      hosts:
+        - paths:
+            - path: /
+              pathType: Prefix
+              port: 8080
