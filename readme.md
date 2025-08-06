@@ -15,7 +15,7 @@ terraform apply
 ```
 
 ### 2. EKSクラスタへの接続
-以下のドキュメントに従ってkubectlおよびAWS CLIのインストールされた端末からEKS clusterに対して接続できるようにします。
+以下のドキュメントに従ってkubectlとAWS CLIがインストールされた端末からEKS clusterに接続できるようにします。
 
 https://docs.aws.amazon.com/ja_jp/eks/latest/userguide/create-kubeconfig.html
 
