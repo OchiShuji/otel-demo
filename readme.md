@@ -45,7 +45,7 @@ helm install my-otel-demo open-telemetry/opentelemetry-demo
 
 Ingressを使用してクラスタ外部からアクセスしたい場合、以下のようにvaluesを適用します。
 ```
-helm upgrade my-otel-demo open-telemetry/opentelemetry-demo　-f opentelemetry-demo/Values.yaml
+helm upgrade my-otel-demo open-telemetry/opentelemetry-demo -f opentelemetry-demo/Values.yaml
 ```
 
 ### 5. デモアプリへのアクセス

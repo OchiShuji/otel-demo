@@ -2,10 +2,8 @@ components:
   frontend-proxy:
     ingress:
       enabled: true
-      annotations: {}
       annotations:
-        kubernetes.io/ingress.class: alb
-        kubernetes.io/role/elb: 1
+        kubernetes.io/ingress.class: "alb"
       ingressClassName: alb
       hosts:
         - paths:
